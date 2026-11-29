@@ -22,6 +22,17 @@ javac -encoding UTF-8 -d out $(find src -name '*.java')
 java -cp out com.village.Main
 ```
 
+### Sous Windows
+
+Double-clique sur `run.bat`, ou lance-le depuis `cmd` / PowerShell :
+
+```bat
+run.bat     REM compile + lance le jeu
+demo.bat    REM démo en console, sans fenêtre
+```
+
+Même prérequis : JDK 11+ avec `javac` et `java` dans le `PATH` (tes variables d'environnement). Les scripts `.sh` restent pour Linux/macOS.
+
 ## Démo sans interface graphique (test rapide, utile sur un serveur)
 
 ```sh
